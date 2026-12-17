@@ -48,7 +48,7 @@ EPLAY 是一个给 OneXPlayer 3 用的 Windows 掌机工具箱，把画质增强
 
 | 文件 | 用途 |
 |---|---|
-| `EPLAY_vX.Y.Z_完整分享包.zip` | **首次安装 / 离线安装推荐**。把整个 ZIP 解压到普通目录（例如 `D:\EPLAY`），再运行里面的 `EPLAY.exe`。不要只复制 exe；同目录的 `payload`、`reframework`、WebView2 的 DLL 和 `使用说明.md` 都要保留。 |
+| `EPLAY_vX.Y.Z_full.zip` | **首次安装 / 离线安装推荐**（本次为 `EPLAY_v3.75.0_full.zip`）。把整个 ZIP 解压到普通目录（例如 `D:\EPLAY`），再运行里面的 `EPLAY.exe`。不要只复制 exe；同目录的 `payload`、`reframework`、WebView2 的 DLL 和 `使用说明.md` 都要保留。 |
 | `EPLAY.exe` | 单个主程序，供 EPLAY 内置的自动更新使用；也可用于替换已有完整安装目录里的同名单个文件。**单独下载它无法组成全新可运行安装。** |
 
 系统需求：**仅 OneXPlayer 3（OP3）**，Windows 10/11 x64，通常需要系统自带的 .NET Framework 4.8；使用内置 N网浏览器需要 Microsoft Edge WebView2 Runtime。程序没有代码签名，Windows SmartScreen 可能提示「未知发布者」，请确认来源后再运行。
@@ -123,7 +123,7 @@ Open **[Latest Releases](https://github.com/eviefryec/eplay-releases/releases/la
 
 | File | Purpose |
 |---|---|
-| `EPLAY_vX.Y.Z_完整分享包.zip` | **Recommended for a fresh or offline install.** Extract the entire ZIP to a normal folder such as `D:\EPLAY`, then run `EPLAY.exe` inside it. Do not copy only the exe: `payload`, `reframework`, the WebView2 DLLs and the bundled usage guide must stay beside it. |
+| `EPLAY_vX.Y.Z_full.zip` | **Recommended for a fresh or offline install** (`EPLAY_v3.75.0_full.zip` for this release). Extract the entire ZIP to a normal folder such as `D:\EPLAY`, then run `EPLAY.exe` inside it. Do not copy only the exe: `payload`, `reframework`, the WebView2 DLLs and the bundled usage guide must stay beside it. |
 | `EPLAY.exe` | Single main executable used by EPLAY's built-in automatic updater. It can also replace the exe inside an existing complete installation. **It is not a complete fresh install by itself.** |
 
 Requirements: **OneXPlayer 3 (OP3) only**, Windows 10/11 x64, .NET Framework 4.8 (normally included with Windows), and Microsoft Edge WebView2 Runtime for the embedded Nexus Mods browser. The executable is unsigned, so Windows SmartScreen may say “Unknown publisher”; verify the source before running it.
